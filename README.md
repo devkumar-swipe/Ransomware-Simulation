@@ -32,7 +32,7 @@ Do **NOT** use it on real or personal data. Run only in disposable test folders.
 ### Installation
 Clone the repository:
 ```bash
-git clone https://github.com/devkumar-wipe/Ransomware-Simulation.git
+git clone https://github.com/devkumar-swipe/Ransomware-Simulation.git
 cd Ransomware-Simulation
 ```
 
